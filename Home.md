@@ -1,1 +1,1 @@
-Welcome to the CheatSheet wiki!
+Welcome to the Cheat Sheet wiki!
